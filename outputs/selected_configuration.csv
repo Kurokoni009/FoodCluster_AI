@@ -1,0 +1,10 @@
+Tahun,Algoritma,Parameter
+2024,GMM,{'components': 2}
+2024,Hierarchical,{'k': 2}
+2024,K-Means,{'k': 2}
+2025,GMM,{'components': 2}
+2025,Hierarchical,{'k': 2}
+2025,K-Means,{'k': 2}
+2026,GMM,{'components': 2}
+2026,Hierarchical,{'k': 2}
+2026,K-Means,{'k': 2}

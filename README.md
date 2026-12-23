@@ -1,5 +1,9 @@
 # Proyek UAS Analisis Data Multivariat
 
+Judul : PENGELOMPOKAN KABUPATEN/KOTA DI INDONESIA BERDASARKAN DIMENSI KETAHANAN PANGAN MENGGUNAKAN EMPAT ALGORITMA CLUSTERING TAHUN 2024–2026
+
+Link Dataset : https://data.go.id/dataset/dataset/indeks-ketahanan-pangan-ikp-tingkat-kabupaten-kota-tahun-2024-2026-12-indikator
+
 Kelompok 9 : Clustering
 
 Anggota Kelompok :

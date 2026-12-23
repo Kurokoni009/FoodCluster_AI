@@ -7,7 +7,7 @@ Link Dataset : https://data.go.id/dataset/dataset/indeks-ketahanan-pangan-ikp-ti
 Kelompok 9 : Clustering
 
 Anggota Kelompok :
-- Narendra Farel Arivanto (25032014029)
+- Narendra Farel Arivanto (25032014021)
 - Nadhif Dafa Aditra (25032014029)
 
 # FoodCluster AI — Streamlit Dashboard

@@ -1,3 +1,10 @@
+# Proyek UAS Analisis Data Multivariat
+
+Kelompok 9 : Clustering
+Anggota Kelompok :
+- Narendra Farel Arivanto (25032014029)
+- Nadhif Dafa Aditra (25032014029)
+
 # FoodCluster AI — Streamlit Dashboard
 
 Aplikasi interaktif untuk menampilkan hasil penelitian clustering ketahanan pangan kabupaten/kota Indonesia periode 2024–2026.
